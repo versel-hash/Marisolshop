@@ -1,0 +1,3 @@
+{
+  "buildCommand": "mkdir public && sed 's|VERCEL_SUPABASE_URL|$VERCEL_SUPABASE_URL|g; s|VERCEL_SUPABASE_ANON_KEY|$VERCEL_SUPABASE_ANON_KEY|g' index.html > public/index.html"
+}
